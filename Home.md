@@ -24,45 +24,29 @@ O gestor do aplicativo é o farmacêutico responsável por administrar o sistema
 ## Requisitor Funcionais
 ###FARMAGNUS GESTOR
 1. Cadastro e Controle de Acesso
-Cadastro da Empresa:
+**Cadastro da Empresa:**
  O gestor (representante da empresa/farmácia) realizará o cadastro utilizando os seguintes dados:
+* Nome da empresa
+* Responsável
+* CNPJ
+* Telefone
+* E-mail
+* Senha
 
-
-Nome da empresa
-Responsável
-CNPJ
-Telefone
-E-mail
-Senha
-
-
-Validação de Acesso por CNPJ:
-
+**Validação de Acesso por CNPJ:**
 
 Será utilizada uma lista dinâmica de CNPJs autorizados, permitindo adicionar ou remover entradas conforme necessário.
-
-
 Caso o CNPJ informado não esteja na lista, o sistema exibirá uma mensagem padrão "CNPJ não autorizado".
 
-
-Observação: Não existe um fluxo específico para tentativas repetidas de cadastro com CNPJs não autorizados, apenas a mensagem padrão.
-
-
-
 2. Autenticação e Recuperação de Senha
-Login:
-
-
+**Login:**
 O acesso será realizado utilizando o CNPJ e a senha cadastrada, representando o gerenciamento da empresa no sistema.
 
-
-Recuperação de Senha:
-
+**Recuperação de Senha:**
 
 O fluxo de recuperação envolve o envio de um código para o e-mail cadastrado.
-
-
 O usuário deverá inserir esse código para validar sua identidade e, em seguida, poderá alterar a senha.
+
 3. Tela de Pedidos
 Fluxo dos Pedidos:
 
